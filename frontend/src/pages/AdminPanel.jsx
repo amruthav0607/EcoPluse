@@ -11,7 +11,10 @@ import {
 
 import "./AdminPanel.css";
 
-const API_URL = `http://${window.location.hostname}:5000`;
+const API_URL = (
+  import.meta.env.VITE_API_URL ||
+  `http://${window.location.hostname}:5000`
+).replace(/\/$/, "");
 
 function AdminPanel() {
   const [overview, setOverview] = useState(null);
@@ -51,6 +54,7 @@ function AdminPanel() {
       setOverview(overviewData);
       setUsers(usersData.users || []);
       setLoginHistory(historyData.history || []);
+
     } catch (err) {
       setError(err.message || "Unable to connect to the server.");
     } finally {
@@ -88,9 +92,12 @@ function AdminPanel() {
         throw new Error(data.error || "Unable to clear records.");
       }
 
-      setMessage("Fresh start successful! All monitoring and login history has been cleared.");
+      setMessage(
+        "Fresh start successful! All monitoring and login history has been cleared."
+      );
 
       await loadAdminData();
+
     } catch (err) {
       setError(err.message || "Unable to clear records.");
     } finally {
