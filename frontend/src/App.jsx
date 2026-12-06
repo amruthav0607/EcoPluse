@@ -27,7 +27,7 @@ import AdminPanel from "./pages/AdminPanel";
 
 import "./App.css";
 
-const API_URL = `http://${window.location.hostname}:5000`;
+const API_URL = import.meta.env.VITE_API_URL || `http://${window.location.hostname}:5000`;
 
 function LoginPage({ onLogin }) {
   const [mode, setMode] = useState("login");
