@@ -1,0 +1,393 @@
+
+.carbon-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #e8f3e7;
+}
+
+/* HEADER */
+
+.carbon-heading,
+.carbon-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.carbon-eyebrow {
+  color: #a5d66b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.carbon-heading h2 {
+  font-size: 27px;
+  margin: 8px 0;
+  color: #f2f8ed;
+}
+
+.carbon-heading p,
+.carbon-section-heading p {
+  color: #9caf9a;
+  font-size: 13px;
+  margin: 0;
+}
+
+.carbon-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid #587d43;
+  border-radius: 9px;
+  background: #203b27;
+  color: #b8e98b;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.carbon-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.carbon-spin {
+  animation: carbonRotate 1s linear infinite;
+}
+
+@keyframes carbonRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* MAIN CARBON PANEL */
+
+.carbon-main-panel {
+  min-height: 255px;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  align-items: center;
+  background:
+    radial-gradient(
+      circle at 85% 40%,
+      rgba(135, 192, 81, 0.2),
+      transparent 34%
+    ),
+    linear-gradient(120deg, #1d3826, #172d21 65%, #203b27);
+  border: 1px solid #456d3b;
+  border-radius: 17px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.16);
+}
+
+.carbon-main-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #b7e88b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.carbon-main-info h3 {
+  margin: 16px 0 5px;
+  font-size: 19px;
+  color: #e9f5e3;
+}
+
+.carbon-main-value {
+  margin-top: 7px;
+  font-size: 61px;
+  font-weight: 750;
+  line-height: 1.2;
+  color: #f4ffe9;
+}
+
+.carbon-main-value span {
+  margin-left: 9px;
+  font-size: 24px;
+  color: #b5dd8e;
+}
+
+.carbon-main-description {
+  margin: 8px 0;
+  color: #a8bd9f;
+  font-size: 13px;
+}
+
+.carbon-main-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 17px;
+  color: #b7e88b;
+  font-size: 12px;
+}
+
+.carbon-main-icon {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: #a5d66b;
+}
+
+.carbon-main-icon span {
+  font-size: 22px;
+  font-weight: 700;
+  color: #c4e99f;
+}
+
+/* STATISTICS */
+
+.carbon-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.carbon-stat-card {
+  padding: 21px;
+  background: linear-gradient(145deg, #192c20, #14251b);
+  border: 1px solid #344e35;
+  border-radius: 13px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.carbon-stat-card:hover {
+  transform: translateY(-3px);
+  border-color: #83b85b;
+}
+
+.carbon-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.carbon-stat-top > span {
+  color: #a8bda2;
+  font-size: 13px;
+}
+
+.carbon-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 39px;
+  height: 39px;
+  border-radius: 10px;
+  background: rgba(144, 193, 94, 0.13);
+  color: #a5d66b;
+}
+
+.carbon-stat-card h3 {
+  margin: 20px 0 7px;
+  color: #eaf7e3;
+  font-size: 29px;
+}
+
+.carbon-stat-card h3 small {
+  font-size: 14px;
+  color: #a6bd9e;
+}
+
+.carbon-stat-card > p {
+  margin: 0;
+  color: #91a58b;
+  font-size: 12px;
+}
+
+.carbon-increase {
+  color: #f0b66d !important;
+}
+
+.carbon-decrease {
+  color: #a5d66b !important;
+}
+
+/* SECTIONS */
+
+.carbon-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.carbon-section-heading h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #edf7e9;
+}
+
+.carbon-unit-badge {
+  padding: 7px 11px;
+  border: 1px solid #4e7040;
+  border-radius: 7px;
+  color: #b7df91;
+  background: rgba(130, 174, 82, 0.1);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* GRAPH */
+
+.carbon-chart-card {
+  min-height: 370px;
+  padding: 20px 14px 12px;
+  background: linear-gradient(145deg, #172a1d, #122119);
+  border: 1px solid #344e35;
+  border-radius: 14px;
+}
+
+/* TABLE */
+
+.carbon-table-container {
+  max-height: 430px;
+  overflow: auto;
+  background: #17291d;
+  border: 1px solid #344e35;
+  border-radius: 12px;
+}
+
+.carbon-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.carbon-table th {
+  position: sticky;
+  top: 0;
+  background: #233b29;
+  color: #bce397;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 15px 18px;
+  white-space: nowrap;
+}
+
+.carbon-table td {
+  padding: 13px 18px;
+  border-top: 1px solid #2b4030;
+  color: #b5c7ae;
+  font-size: 13px;
+}
+
+.carbon-table tbody tr:hover {
+  background: rgba(142, 190, 94, 0.08);
+}
+
+.carbon-table-value {
+  color: #d1edb2 !important;
+  font-weight: 700;
+}
+
+/* DATA SOURCE */
+
+.carbon-data-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 18px;
+  background: rgba(85, 132, 58, 0.12);
+  border: 1px solid rgba(128, 178, 88, 0.25);
+  border-radius: 10px;
+  color: #b4dc91;
+}
+
+.carbon-data-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.carbon-data-note p {
+  margin: 0;
+  color: #aec0a5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.carbon-data-note strong {
+  color: #c5e8a3;
+}
+
+/* LOADING AND ERROR */
+
+.carbon-message,
+.carbon-error {
+  padding: 22px;
+  text-align: center;
+  background: #17291d;
+  border: 1px solid #344e35;
+  border-radius: 12px;
+  color: #c5d9b9;
+}
+
+.carbon-error {
+  color: #ffaaaa;
+}
+
+.carbon-error button {
+  padding: 8px 14px;
+  background: #294b2d;
+  color: white;
+  border: 1px solid #60864b;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .carbon-stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .carbon-main-panel {
+    grid-template-columns: 1fr 140px;
+  }
+}
+
+@media (max-width: 600px) {
+  .carbon-heading,
+  .carbon-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .carbon-main-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .carbon-main-icon {
+    display: none;
+  }
+
+  .carbon-main-value {
+    font-size: 48px;
+  }
+
+  .carbon-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .carbon-table th,
+  .carbon-table td {
+    padding: 11px;
+    font-size: 11px;
+  }
+
+  .carbon-chart-card {
+    padding: 12px 5px;
+  }
+}
